@@ -1,0 +1,54 @@
+[English](Installation-and-Setup) · **Español**
+
+# Instalación y configuración
+
+## Requisitos
+
+- Windows 10 u 11 de 64 bits
+- Runtime WebView2, incluido en ambos por defecto
+- Para compilar desde el código: Node.js 20 LTS o superior con npm, y Rust 1.80 o superior
+
+## Descarga
+
+Obtén `CyberWords_{version}_x64-setup.exe` o el ZIP portable desde la [lista de versiones](https://github.com/CyberGems/CyberWords/releases). CyberWords está en 0.x, así que todas las versiones se marcan como pre-release: el endpoint `releases/latest` de GitHub no las resuelve y devuelve 404. `SHA256SUMS.txt`, en la misma versión, contiene los checksums de ambos archivos.
+
+## Instalar
+
+1. Ejecuta el setup descargado.
+2. Inicia CyberWords desde el menú Inicio. Se queda en la bandeja del sistema y no abre una ventana principal.
+3. Pulsa `Ctrl+Shift+D` sobre una palabra para comprobar que la captura funciona.
+4. Abre **Ajustes** para elegir idiomas y fuentes.
+
+## Edición portable
+
+Descomprime el ZIP en cualquier carpeta y ejecuta `CyberWords.exe`. El perfil vive en una carpeta `data` junto al ejecutable, así que la app se puede llevar en un USB. La versión portable nunca modifica el inicio automático de Windows y no descarga actualizaciones por sí sola: usa la acción **Página de la versión** en el aviso para obtener el ZIP nuevo.
+
+## Windows SmartScreen
+
+El instalador no está firmado con Authenticode, así que Windows puede mostrar el diálogo azul «Windows protegió tu PC» en el primer arranque. Es normal en un ejecutable sin firma. Pulsa **Más información** y después **Ejecutar de todos modos** para continuar. Puedes verificar el archivo antes comparando su SHA-256 con `SHA256SUMS.txt`, analizándolo en VirusTotal o compilándolo tú mismo. El código fuente es público.
+
+## Compilar desde el código
+
+```powershell
+git clone https://github.com/CyberGems/CyberWords.git
+cd CyberWords
+npm install
+npm run tauri dev        # desarrollo con recarga en caliente
+npm run tauri build      # instalador NSIS y artefactos del actualizador
+```
+
+Las comprobaciones que usa el workflow de versión son:
+
+| Comando | Uso |
+|---|---|
+| `npm run format:check` | Formato con Prettier, tolerante con CRLF y LF |
+| `npm run i18n:check` | Paridad de claves inglés/español |
+| `node scripts/smoke.mjs` | Invariantes rápidos, sin la app |
+| `cargo test --manifest-path src-tauri/Cargo.toml` | Pruebas unitarias de Rust |
+| `cargo test --manifest-path src-tauri/Cargo.toml --test providers_live -- --ignored` | Proveedores en vivo |
+
+Las pruebas de proveedores en vivo contactan con los servicios reales y están ignoradas por defecto.
+
+## Desinstalar
+
+Usa el menú de aplicaciones de Windows o el desinstalador del propio setup. Para borrar también tus datos, elimina la carpeta del perfil: `%APPDATA%\CyberWords` en la versión instalada, o la carpeta `data` junto al ejecutable en la portable. Consulta [Historial y caché](History-and-Cache-es).

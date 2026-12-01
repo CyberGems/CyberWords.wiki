@@ -1,0 +1,54 @@
+**English** · [Español](Installation-and-Setup-es)
+
+# Installation & Setup
+
+## Requirements
+
+- Windows 10 or Windows 11, 64-bit
+- WebView2 runtime, included in both by default
+- For building from source: Node.js 20 LTS or newer with npm, and Rust 1.80 or newer
+
+## Download
+
+Get `CyberWords_{version}_x64-setup.exe` or the portable ZIP from the [release list](https://github.com/CyberGems/CyberWords/releases). CyberWords is 0.x, so all releases are marked as pre-release: GitHub's `releases/latest` endpoint does not resolve them, and the release list is the place to look. `SHA256SUMS.txt` in the same release carries the checksums of both files.
+
+## Install
+
+1. Run the downloaded setup.
+2. Start CyberWords from the Start menu. It stays in the system tray and does not open a main window.
+3. Press `Ctrl+Shift+D` over a word to check that capture works.
+4. Open **Settings** to choose your languages and sources.
+
+## Portable edition
+
+Unpack the ZIP into any folder and run `CyberWords.exe`. The profile lives in a `data` folder beside the executable, so the app can travel on a USB stick. The portable build never changes Windows autostart and does not download updates by itself: use the **Release page** action in the update notice to fetch the new ZIP.
+
+## Windows SmartScreen
+
+The installer is not Authenticode-signed, so Windows may show the blue "Windows protected your PC" dialog on first run. This is expected for an unsigned executable. Click **More info** and then **Run anyway** to continue. You can verify the file first by comparing its SHA-256 with `SHA256SUMS.txt`, scanning it on VirusTotal, or building from source. The source code is public.
+
+## Build from source
+
+```powershell
+git clone https://github.com/CyberGems/CyberWords.git
+cd CyberWords
+npm install
+npm run tauri dev        # development with hot reload
+npm run tauri build      # NSIS installer and updater artifacts
+```
+
+The checks used by the release workflow are:
+
+| Command | Purpose |
+|---|---|
+| `npm run format:check` | Prettier formatting, tolerant of CRLF and LF |
+| `npm run i18n:check` | English/Spanish key parity |
+| `node scripts/smoke.mjs` | Fast invariants, no app needed |
+| `cargo test --manifest-path src-tauri/Cargo.toml` | Rust unit tests |
+| `cargo test --manifest-path src-tauri/Cargo.toml --test providers_live -- --ignored` | Live provider checks |
+
+The live provider tests contact the real services and are ignored by default.
+
+## Uninstall
+
+Use Windows Settings or the installer's uninstaller. To remove your data too, delete the profile folder: `%APPDATA%\CyberWords` for installed builds, or the `data` folder next to the executable for portable builds. See [History & Cache](History-and-Cache).

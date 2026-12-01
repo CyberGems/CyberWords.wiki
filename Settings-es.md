@@ -1,0 +1,52 @@
+[English](Settings) · **Español**
+
+# Ajustes
+
+Abre **Ajustes** desde el panel o el menú de bandeja. Está organizado en siete secciones.
+
+## General
+
+- **Tema:** CyberWords, Gris, Claro o Sistema.
+- **Idioma de la interfaz:** inglés o español.
+
+## Idiomas
+
+- **Traducir a:** idioma de destino de las nuevas búsquedas. Los resultados ya guardados conservan el idioma con el que se buscaron.
+
+## Atajos
+
+- **Buscar palabra bajo el cursor** y **Abrir búsqueda**: haz clic en el campo y pulsa la combinación que quieras.
+- La app se niega a guardar una combinación que otra aplicación ya ocupa y marca como inválida la combinación no válida.
+- Los valores por defecto son `Ctrl+Shift+D` y `Ctrl+Shift+F`. Consulta [Atajos de teclado](Keyboard-Shortcuts-es).
+
+## Captura
+
+- **Buscar al hacer clic:** activa el gesto de modificador+clic. Alt es el modificador por defecto; se puede elegir botón izquierdo o derecho.
+- **Modificador:** Ctrl, Alt o Shift.
+- **Botón del ratón:** Izquierdo o Derecho. Con Derecho, no se abre el menú contextual de la app de destino.
+- **Mantener el panel abierto hasta cerrarlo:** fija los resultados por defecto.
+- **Copiar un término al hacer clic:** un clic en un chip o término lo copia.
+
+Un aviso en esta sección explica que seleccionar la palabra en la app de origen necesita soporte de accesibilidad, y que el gesto consume el clic. Consulta [Métodos de captura](Capture-Methods-es).
+
+## Fuentes
+
+Cinco interruptores independientes: **Google Translate (no oficial)**, **MyMemory**, **Datamuse**, **Wiktionary** y, entre las opciones de idioma, el campo de correo que eleva la cuota de MyMemory de 5.000 a 50.000 caracteres al día. Al desactivar una fuente dejan de enviarse peticiones a ella.
+
+## Datos
+
+- **Entradas del historial a conservar**
+- **Borrar caché de búsquedas**
+- **Borrar historial**
+- **Ubicación del perfil**, con botón para copiarla
+
+Consulta [Historial y caché](History-and-Cache-es).
+
+## Acerca de
+
+- **Versión** de la app instalada.
+- **Comprobar actualizaciones automáticamente**: busca una versión nueva unos segundos después del arranque y la muestra en el menú de bandeja; no se descarga nada hasta que lo pidas.
+- **Comprobar actualizaciones**: ejecuta la comprobación al momento.
+- Enlaces a la licencia y a la suite.
+
+Consulta [Actualizaciones](Updates-es) y [Bandeja del sistema](System-Tray-es).

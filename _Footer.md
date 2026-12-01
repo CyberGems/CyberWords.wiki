@@ -1,0 +1,1 @@
+CyberWords is free and open source software licensed under [GPLv3](https://github.com/CyberGems/CyberWords/blob/master/LICENSE). Made by [CyberGems](https://cybergems.org/). · CyberWords es software libre y de código abierto con licencia [GPLv3](https://github.com/CyberGems/CyberWords/blob/master/LICENSE), creado por [CyberGems](https://cybergems.org/).

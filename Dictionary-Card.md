@@ -1,0 +1,40 @@
+**English** · [Español](Dictionary-Card-es)
+
+# Dictionary Card
+
+Every lookup produces one compact card in the panel. Which fields appear depends on what the source returned.
+
+## Fields
+
+| Field | Meaning |
+|---|---|
+| **Word and part of speech** | The captured or typed term and its grammatical category when available |
+| **Phonetic transcription** | Shown when the source provides one |
+| **Translation** | Candidate translations into the language selected in Settings |
+| **Reverse translation** | How the source language is translated back, useful when learning |
+| **Definitions** | English definitions from Free Dictionary API, other languages from Wiktionary REST |
+| **Examples** | Example sentences when the source includes them |
+| **Synonyms and antonyms** | From Datamuse, shown as clickable chips |
+| **Sources** | Names the services that supplied the answer |
+
+Click any term to copy it. The panel confirms the copy in place.
+
+## Provider notices
+
+If one service fails or has nothing for a word, the other results are still displayed and a notice names the providers that did not answer. A word with no definitions can still show a translation; in that case the card is labelled **translation only**.
+
+## Sources
+
+| Purpose | Service | Notes |
+|---|---|---|
+| Translation and word cards | Google Translate (`client=gtx`) | Unofficial and undocumented. Richest card. Can be disabled. |
+| Translation fallback | MyMemory | 5,000 characters/day anonymously, 50,000 with an email |
+| English definitions | Free Dictionary API | `dictionaryapi.dev` |
+| Other definitions | Wiktionary REST | Content is CC BY-SA and attributed in the panel |
+| Synonyms and antonyms | Datamuse | English |
+
+Every source has a switch in **Settings → Sources**. Nothing is requested while a source is off. Only the word you looked up is sent, and only to the service that answers it; see [PRIVACY.md](https://github.com/CyberGems/CyberWords/blob/master/PRIVACY.md).
+
+## Keeping a result
+
+Use the pin button to keep the panel open, **Save word** in History to keep the entry beyond a clear, and the speaker button to hear it. See [History & Cache](History-and-Cache) and [Pronunciation](Pronunciation).
