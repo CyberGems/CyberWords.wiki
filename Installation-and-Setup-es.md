@@ -42,7 +42,7 @@ Las comprobaciones que usa el workflow de versión son:
 | Comando | Uso |
 |---|---|
 | `npm run format:check` | Formato con Prettier, tolerante con CRLF y LF |
-| `npm run i18n:check` | Paridad de claves inglés/español |
+| `npm run i18n:check` | Paridad de claves en los seis idiomas, familias plurales, claves muertas y las etiquetas de bandeja generadas para Rust |
 | `node scripts/smoke.mjs` | Invariantes rápidos, sin la app |
 | `cargo test --manifest-path src-tauri/Cargo.toml` | Pruebas unitarias de Rust |
 | `cargo test --manifest-path src-tauri/Cargo.toml --test providers_live -- --ignored` | Proveedores en vivo |

@@ -24,7 +24,7 @@ Aquí encontrarás las guías detalladas de cada parte de la app.
 | **Pronunciación** | TTS de Google Translate con las voces del sistema de Windows como respaldo sin conexión |
 | **Fuentes** | Google Translate, MyMemory, Free Dictionary API, Wiktionary y Datamuse, cada una desactivable |
 | **Historial y caché** | Base SQLite con caché de 30 días, historial buscable y palabras guardadas |
-| **Idiomas y temas** | Interfaz completa en inglés y español, con temas CyberWords, Gris, Claro y Sistema |
+| **Idiomas y temas** | Interfaz completa en seis idiomas (inglés, español, alemán, francés, italiano y portugués de Brasil), con temas CyberWords, Gris, Claro y Sistema |
 | **Actualizaciones** | Comprobación automática opcional, instaladores firmados y versión portable que se actualiza a mano |
 
 ### Política de privacidad

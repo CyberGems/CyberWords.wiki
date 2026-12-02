@@ -7,7 +7,9 @@ Open **Settings** from the panel or the tray menu. It is organised into seven se
 ## General
 
 - **Theme:** CyberWords, Gray, Light or System.
-- **Interface language:** English or Spanish.
+- **Interface language:** English, Spanish, German, French, Italian or Brazilian Portuguese. The first run follows the Windows language.
+
+German, French, Italian and Portuguese have no native reviewer on record yet, so treat their wording as unverified.
 
 ## Languages
 

@@ -42,7 +42,7 @@ The checks used by the release workflow are:
 | Command | Purpose |
 |---|---|
 | `npm run format:check` | Prettier formatting, tolerant of CRLF and LF |
-| `npm run i18n:check` | English/Spanish key parity |
+| `npm run i18n:check` | Key parity across the six locales, plural families, dead keys and the generated Rust tray labels |
 | `node scripts/smoke.mjs` | Fast invariants, no app needed |
 | `cargo test --manifest-path src-tauri/Cargo.toml` | Rust unit tests |
 | `cargo test --manifest-path src-tauri/Cargo.toml --test providers_live -- --ignored` | Live provider checks |
