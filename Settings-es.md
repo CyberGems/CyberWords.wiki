@@ -9,8 +9,6 @@ Abre **Ajustes** desde el panel o el menú de bandeja. Está organizado en siete
 - **Tema:** CyberWords, Gris, Claro o Sistema.
 - **Idioma de la interfaz:** inglés, español, alemán, francés, italiano o portugués de Brasil. El primer arranque sigue el idioma de Windows.
 
-El alemán, el francés, el italiano y el portugués aún no tienen un revisor nativo registrado, así que trata su redacción como no verificada.
-
 ## Idiomas
 
 - **Traducir a:** idioma de destino de las nuevas búsquedas. Los resultados ya guardados conservan el idioma con el que se buscaron.
