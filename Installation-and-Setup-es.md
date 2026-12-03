@@ -37,6 +37,8 @@ npm run tauri dev        # desarrollo con recarga en caliente
 npm run tauri build      # instalador NSIS y artefactos del actualizador
 ```
 
+`npm run tauri build` firma los artefactos del actualizador, así que necesita la clave minisign: pon el contenido de `~/.tauri/cyberwords.key` en `TAURI_SIGNING_PRIVATE_KEY`. Sin ella la compilación se detiene en lugar de generar un instalador que el actualizador rechazaría.
+
 Las comprobaciones que usa el workflow de versión son:
 
 | Comando | Uso |

@@ -37,6 +37,8 @@ npm run tauri dev        # development with hot reload
 npm run tauri build      # NSIS installer and updater artifacts
 ```
 
+`npm run tauri build` signs the updater artifacts, so it needs the minisign key: put the contents of `~/.tauri/cyberwords.key` in `TAURI_SIGNING_PRIVATE_KEY`. Without it the build stops instead of producing an installer the updater would reject.
+
 The checks used by the release workflow are:
 
 | Command | Purpose |
