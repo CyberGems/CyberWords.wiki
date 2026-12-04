@@ -7,6 +7,7 @@
 
 **Primeros pasos**
 - [¿Cómo se usa CyberWords?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 - [Instalación y configuración](Installation-and-Setup-es)
 
 **Funciones principales**
@@ -29,6 +30,7 @@
 
 **Getting Started**
 - [How Do You Use CyberWords?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 - [Installation & Setup](Installation-and-Setup)
 
 **Core Features**
