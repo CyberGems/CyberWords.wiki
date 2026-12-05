@@ -25,6 +25,16 @@ Alt es el valor por defecto porque Ctrl+clic y Shift+clic ya significan algo en 
 
 `Escape` cierra el panel salvo que esté fijado. El botón de fijar en la cabecera lo mantiene abierto mientras trabajas. Los términos y sinónimos de un resultado se pueden hacer clic para copiarlos.
 
+Los botones de la cabecera también responden a un atajo local. Solo funcionan mientras el panel tiene el foco, y cada tooltip muestra su combinación.
+
+| Atajo | Acción |
+|---|---|
+| `Alt+P` | Fijar o soltar el panel |
+| `Alt+H` | Abrir el historial |
+| `Alt+S` | Abrir los ajustes |
+| `Alt+B` | Volver a la vista de búsqueda |
+| `Alt+W` | Cerrar el panel |
+
 ## Atajos en conflicto
 
 Cuando otra aplicación ya tiene registrada una combinación, Ajustes lo indica con **Otra aplicación ya está usando esta combinación** y no la guarda. Usa otra combinación en lugar de forzar el cambio.
