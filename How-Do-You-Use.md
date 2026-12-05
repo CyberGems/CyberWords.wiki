@@ -4,6 +4,18 @@
 
 CyberWords starts in the system tray. There is no main window to close, and the panel only appears when you ask for a word.
 
+## Use the tray menu
+
+Right click the tray icon to open the menu. The app draws it itself, so it matches the panel in every theme.
+
+- A left click opens the search panel directly; the menu is on the right click.
+- **Search** and **History** open those views. **Look up word under cursor** reads whatever is under the pointer.
+- The pin row states what the panel does. **Keep panel open** pins it so it survives a click outside; the same row then reads **Allow closing**, which lets it close on blur again.
+- The update row shows the version waiting to install, or **Check for updates** when there is none.
+- **Quit CyberWords** closes the app.
+
+Click outside the menu, or press `Escape`, to dismiss it without changing the panel.
+
 ## Look up a word while you read
 
 1. Put the pointer over a word in a browser, a document, an email or a chat.
