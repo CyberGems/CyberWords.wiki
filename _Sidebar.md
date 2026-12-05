@@ -1,51 +1,51 @@
-## CyberWords Wiki
+# CyberWords Wiki
 
 <details>
 <summary>Español — índice</summary>
 
-### [Inicio](Home-es)
+## [Inicio](Home-es)
 
-**Primeros pasos**
+# Primeros pasos
 - [¿Cómo se usa CyberWords?](How-Do-You-Use-es)
 - [Idiomas y localización](Languages-and-Localization-es)
 - [Instalación y configuración](Installation-and-Setup-es)
 
-**Funciones principales**
+# Funciones principales
 - [Métodos de captura](Capture-Methods-es)
 - [Ficha de diccionario](Dictionary-Card-es)
 - [Pronunciación](Pronunciation-es)
 - [Historial y caché](History-and-Cache-es)
 
-**Configuración**
+# Configuración
 - [Ajustes](Settings-es)
 - [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Bandeja del sistema](System-Tray-es)
 - [Actualizaciones](Updates-es)
 
-**Referencia**
+# Referencia
 - [Preguntas frecuentes](FAQ-es)
 </details>
 
-### [Home](Home)
+## [Home](Home)
 
-**Getting Started**
+# Getting Started
 - [How Do You Use CyberWords?](How-Do-You-Use)
 - [Languages and localization](Languages-and-Localization)
 - [Installation & Setup](Installation-and-Setup)
 
-**Core Features**
+# Core Features
 - [Capture Methods](Capture-Methods)
 - [Dictionary Card](Dictionary-Card)
 - [Pronunciation](Pronunciation)
 - [History & Cache](History-and-Cache)
 
-**Configuration**
+# Configuration
 - [Settings](Settings)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [System Tray](System-Tray)
 - [Updates](Updates)
 
-**Reference**
+# Reference
 - [FAQ](FAQ)
 
 ---
