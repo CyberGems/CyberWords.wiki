@@ -9,7 +9,7 @@ CyberWords arranca en la bandeja del sistema. No hay una ventana principal que c
 Haz clic derecho en el icono de la bandeja para abrir el menú. La app lo dibuja ella misma, así que coincide con el panel en todos los temas.
 
 - El clic izquierdo abre el panel de búsqueda directamente; el menú está en el clic derecho.
-- **Buscar** e **Historial** abren esas vistas. **Buscar la palabra bajo el cursor** lee lo que haya bajo el puntero.
+- **Buscar** e **Historial** abren esas vistas. No hay una fila de "palabra bajo el cursor": al pulsar el menú el puntero está encima de él, así que no puede leer la palabra que te interesa. Usa `Ctrl+Shift+D` sobre la palabra, o abre **Buscar** y escríbela.
 - La fila del anclaje dice qué hace el panel. **Mantener el panel abierto** lo ancla para que sobreviva a un clic fuera; entonces la misma fila pasa a **Permitir el cierre**, que vuelve a cerrarlo al perder el foco.
 - La fila de actualización muestra la versión que espera para instalarse, o **Buscar actualizaciones** si no hay ninguna.
 - **Salir de CyberWords** cierra la app.
