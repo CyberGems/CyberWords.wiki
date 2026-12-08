@@ -29,6 +29,6 @@ The panel still opens with the search field and a short explanation, rather than
 
 ## Click to capture
 
-Hold Ctrl, Alt or Shift and click a word to look it up. **Alt** is the default because Ctrl+Click and Shift+Click already mean something in browsers and editors. The gesture is opt-in: a click that triggers a lookup is consumed, so the application underneath does not receive it. With Ctrl selected, Ctrl+Click no longer opens a link in a new tab. Unmodified clicks are untouched, and a press-release pair that moved more than a few pixels is treated as a drag and ignored. The same result is always available through the global shortcut without any interference.
+Hold Ctrl, Alt or Shift and click a word to look it up. The gesture is off by default; once you enable it, **Alt** is the default modifier because Ctrl+Click and Shift+Click already mean something in browsers and editors. A click that triggers a lookup is consumed, so the application underneath does not receive it. With Ctrl selected, Ctrl+Click no longer opens a link in a new tab. Unmodified clicks are untouched, and a press-release pair that moved more than a few pixels is treated as a drag and ignored. The same result is always available through the global shortcut without any interference.
 
 Configure the modifier and mouse button in **Settings → Capture**. See [Keyboard Shortcuts](Keyboard-Shortcuts).

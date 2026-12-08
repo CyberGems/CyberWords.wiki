@@ -8,11 +8,15 @@ CyberWords runs as a single-instance tray application. It does not open a main w
 
 | Item | Action |
 |---|---|
-| **Look up word under cursor** | Same as the global capture shortcut |
 | **Search a word…** | Opens the search panel |
-| **Settings** | Opens Settings |
-| **Check for updates…** | Checks the update channel; becomes **Update to vX.Y.Z** when a release is waiting |
+| **History…** | Opens the history view |
+| **Settings…** | Opens Settings |
+| **Keep panel open** / **Allow closing** | Pins the panel so it survives a click outside, or lets it close on blur again |
+| **Check for updates…** / **Update to vX.Y.Z** | Checks the update channel; becomes the waiting version when a release is available |
+| **Close menu** | Dismisses the menu without changing the panel |
 | **Quit CyberWords** | Exits the app |
+
+There is no "look up word under cursor" row: the pointer sits on the menu while you click it, so the menu cannot read the word you meant. Use `Alt+Shift+D` over the word, or open **Search** and type it.
 
 The update entry changes as soon as the state changes, so the menu always shows whether something is waiting. See [Updates](Updates).
 

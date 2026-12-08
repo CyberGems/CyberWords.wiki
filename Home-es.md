@@ -37,7 +37,7 @@ La declaración completa de la app, con todas las conexiones automáticas y cóm
 
 1. Descarga el instalador desde [Versiones](https://github.com/CyberGems/CyberWords/releases). CyberWords está en 0.x, así que usa la lista de versiones y no `releases/latest`.
 2. Ejecuta el setup e inicia CyberWords desde el menú Inicio; se queda en la bandeja del sistema.
-3. Apunta a una palabra en otra aplicación y pulsa `Ctrl+Shift+D`.
+3. Apunta a una palabra en otra aplicación y pulsa `Alt+Shift+D`.
 4. Abre **Ajustes** para elegir el idioma de interfaz, el idioma de destino, las fuentes y los atajos.
 
 ---

@@ -4,7 +4,7 @@
 
 ## Is CyberWords really free?
 
-Yes. It is free and open source under GPLv3, including for commercial use. There are no ads, no telemetry, no paid tier and no account.
+Yes. It is free and open source under GPL-3.0-only, including for commercial use. There are no ads, no telemetry, no paid tier and no account.
 
 ## Does CyberWords need an account or a server?
 
@@ -16,7 +16,7 @@ Only the word or short phrase you look up, and only to the service that answers 
 
 ## Why did the panel say there is no word under the cursor?
 
-The pointer may be over an image, whitespace, or an app that exposes no text through accessibility. Use `Ctrl+Shift+F` and type the word instead. See [Capture Methods](Capture-Methods).
+The pointer may be over an image, whitespace, or an app that exposes no text through accessibility. Use `Alt+Shift+F` and type the word instead. See [Capture Methods](Capture-Methods).
 
 ## Why is the captured word not highlighted in the source app?
 
@@ -24,7 +24,7 @@ Highlighting needs an accessible text range from that app. Chromium, Edge and Of
 
 ## Does it work in Spanish?
 
-Yes. The whole interface is translated, and lookups work in both languages. Set **Translate into** in Settings. Wiktionary supplies definitions for languages without a free dictionary API.
+Yes. The interface ships in six languages, and lookups work across 21 languages in both directions. Set **Translate into** in Settings. Wiktionary supplies definitions for languages without a free dictionary API.
 
 ## Why can it not read an Administrator window?
 

@@ -12,7 +12,7 @@ La meta de la suite es inglés, español, alemán, francés, italiano y portugu�
 
 1. Abre **Ajustes** en CyberWords.
 2. Selecciona **Idioma de la interfaz** y elige el idioma que quieras.
-3. Aplica el cambio. Si la app pide reiniciarse, acéptalo.
+3. El cambio se aplica al momento, incluido el menú de bandeja. No hay botón de aplicar ni hace falta reiniciar.
 
 El idioma elegido se guarda en la configuración de la app y sigue activo después de cerrarla.
 
@@ -24,7 +24,7 @@ El idioma elegido se guarda en la configuración de la app y sigue activo despu�
 - Entradas del menú de bandeja y textos del instalador cuando ofrece selector de idioma.
 - Etiquetas de atajos y textos de ayuda que forman parte de la interfaz.
 
-El contenido del usuario no se traduce. Los títulos de artículos, notas, nombres de archivo y elementos del portapapeles conservan el idioma en que se crearon.
+Tus propias consultas nunca se traducen: una palabra guardada o una entrada del historial conserva el idioma con el que se buscó.
 
 ---
 
@@ -32,7 +32,7 @@ El contenido del usuario no se traduce. Los títulos de artículos, notas, nombr
 
 - Se usa el inglés cuando falta una traducción.
 - Las fechas y los números siguen las reglas del idioma seleccionado cuando la app lo admite.
-- Las capturas del README y la wiki se mantienen en inglés y español. Son material de documentación, no una afirmación de que la interfaz solo admita dos idiomas.
+- El README y la wiki todavía no incluyen capturas. Cuando las incluyan, se publicarán en inglés y español; es una decisión de documentación, no una afirmación de que la interfaz solo admita dos idiomas.
 
 ## Ayuda a traducir
 

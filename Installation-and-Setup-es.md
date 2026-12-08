@@ -16,7 +16,7 @@ Obtén `CyberWords_{version}_x64-setup.exe` o el ZIP portable desde la [lista de
 
 1. Ejecuta el setup descargado.
 2. Inicia CyberWords desde el menú Inicio. Se queda en la bandeja del sistema y no abre una ventana principal.
-3. Pulsa `Ctrl+Shift+D` sobre una palabra para comprobar que la captura funciona.
+3. Pulsa `Alt+Shift+D` sobre una palabra para comprobar que la captura funciona.
 4. Abre **Ajustes** para elegir idiomas y fuentes.
 
 ## Edición portable

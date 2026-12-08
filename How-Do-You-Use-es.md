@@ -9,7 +9,7 @@ CyberWords arranca en la bandeja del sistema. No hay una ventana principal que c
 Haz clic derecho en el icono de la bandeja para abrir el menú. La app lo dibuja ella misma, así que coincide con el panel en todos los temas.
 
 - El clic izquierdo abre el panel de búsqueda directamente; el menú está en el clic derecho.
-- **Buscar** e **Historial** abren esas vistas. No hay una fila de "palabra bajo el cursor": al pulsar el menú el puntero está encima de él, así que no puede leer la palabra que te interesa. Usa `Ctrl+Shift+D` sobre la palabra, o abre **Buscar** y escríbela.
+- **Buscar** e **Historial** abren esas vistas. No hay una fila de "palabra bajo el cursor": al pulsar el menú el puntero está encima de él, así que no puede leer la palabra que te interesa. Usa `Alt+Shift+D` sobre la palabra, o abre **Buscar** y escríbela.
 - La fila del anclaje dice qué hace el panel. **Mantener el panel abierto** lo ancla para que sobreviva a un clic fuera; entonces la misma fila pasa a **Permitir el cierre**, que vuelve a cerrarlo al perder el foco.
 - La fila de actualización muestra la versión que espera para instalarse, o **Buscar actualizaciones** si no hay ninguna.
 - **Salir de CyberWords** cierra la app.
@@ -19,7 +19,7 @@ Haz clic fuera del menú, o pulsa `Escape`, para cerrarlo sin cambiar el panel.
 ## Buscar una palabra mientras lees
 
 1. Coloca el puntero sobre una palabra en un navegador, un documento, un correo o un chat.
-2. Pulsa `Ctrl+Shift+D`.
+2. Pulsa `Alt+Shift+D`.
 3. Lee la ficha en el panel junto al puntero. El panel indica qué método de captura se usó y cuánto tardó.
 4. Pulsa `Escape` para cerrarlo, o usa el botón de fijar si quieres que siga abierto mientras comparas resultados.
 
@@ -27,7 +27,7 @@ La palabra queda seleccionada en la app de origen mientras el panel está abiert
 
 ## Escribir la palabra tú mismo
 
-1. Pulsa `Ctrl+Shift+F` para abrir el panel de búsqueda.
+1. Pulsa `Alt+Shift+F` para abrir el panel de búsqueda.
 2. Escribe una palabra o una frase corta y elige el idioma de destino.
 3. Pulsa `Intro` para buscarla.
 

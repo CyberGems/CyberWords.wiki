@@ -4,7 +4,7 @@
 
 ## ¿CyberWords es realmente gratis?
 
-Sí. Es libre y de código abierto bajo GPLv3, también para uso comercial. No hay anuncios, telemetría, pago ni cuenta.
+Sí. Es libre y de código abierto bajo GPL-3.0-only, también para uso comercial. No hay anuncios, ni telemetría, ni pago, ni cuenta.
 
 ## ¿Necesita CyberWords una cuenta o un servidor?
 
@@ -16,7 +16,7 @@ Solo la palabra o frase corta que buscas, y solo hacia el servicio que la respon
 
 ## ¿Por qué el panel dice que no hay una palabra bajo el cursor?
 
-El puntero puede estar sobre una imagen, un espacio en blanco o una app que no expone texto mediante accesibilidad. Usa `Ctrl+Shift+F` y escribe la palabra. Consulta [Métodos de captura](Capture-Methods-es).
+El puntero puede estar sobre una imagen, un espacio en blanco o una app que no expone texto mediante accesibilidad. Usa `Alt+Shift+F` y escribe la palabra. Consulta [Métodos de captura](Capture-Methods-es).
 
 ## ¿Por qué la palabra capturada no se resalta en la app de origen?
 
@@ -24,7 +24,7 @@ El resaltado necesita que esa app ofrezca un rango de texto accesible. Chromium,
 
 ## ¿Funciona en español?
 
-Sí. Toda la interfaz está traducida y las búsquedas funcionan en ambos idiomas. Configura **Traducir a** en Ajustes. Wiktionary aporta definiciones para idiomas sin API de diccionario gratuita.
+Sí. La interfaz se publica en seis idiomas y las búsquedas funcionan entre 21 idiomas en ambos sentidos. Configura **Traducir a** en Ajustes. Wiktionary aporta definiciones para idiomas sin API de diccionario gratuita.
 
 ## ¿Por qué no puede leer una ventana de Administrador?
 

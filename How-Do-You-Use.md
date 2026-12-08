@@ -9,7 +9,7 @@ CyberWords starts in the system tray. There is no main window to close, and the 
 Right click the tray icon to open the menu. The app draws it itself, so it matches the panel in every theme.
 
 - A left click opens the search panel directly; the menu is on the right click.
-- **Search** and **History** open those views. There is no "word under the cursor" row: the pointer sits on the menu while you click it, so the menu cannot read the word you meant. Use `Ctrl+Shift+D` over the word, or open **Search** and type it.
+- **Search** and **History** open those views. There is no "word under the cursor" row: the pointer sits on the menu while you click it, so the menu cannot read the word you meant. Use `Alt+Shift+D` over the word, or open **Search** and type it.
 - The pin row states what the panel does. **Keep panel open** pins it so it survives a click outside; the same row then reads **Allow closing**, which lets it close on blur again.
 - The update row shows the version waiting to install, or **Check for updates** when there is none.
 - **Quit CyberWords** closes the app.
@@ -19,7 +19,7 @@ Click outside the menu, or press `Escape`, to dismiss it without changing the pa
 ## Look up a word while you read
 
 1. Put the pointer over a word in a browser, a document, an email or a chat.
-2. Press `Ctrl+Shift+D`.
+2. Press `Alt+Shift+D`.
 3. Read the card in the panel next to the pointer. The panel says which capture method was used and how long it took.
 4. Press `Escape` to dismiss it, or click the pin if you want it to stay open while you compare results.
 
@@ -27,7 +27,7 @@ The word is selected in the source application while the panel is open when that
 
 ## Type a word yourself
 
-1. Press `Ctrl+Shift+F` to open the search panel.
+1. Press `Alt+Shift+F` to open the search panel.
 2. Type a word or a short phrase and choose the target language.
 3. Press `Enter` to look it up.
 

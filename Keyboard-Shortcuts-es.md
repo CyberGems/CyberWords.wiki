@@ -6,20 +6,20 @@
 
 | Atajo | Acción |
 |---|---|
-| `Ctrl+Shift+D` | Buscar la palabra bajo el cursor |
-| `Ctrl+Shift+F` | Abrir el panel de búsqueda |
+| `Alt+Shift+D` | Buscar la palabra bajo el cursor |
+| `Alt+Shift+F` | Abrir el panel de búsqueda |
 
-Ambos son globales porque deben funcionar mientras otra aplicación tiene el foco. Los dos se configuran en **Ajustes → Atajos**, y CyberWords rechaza una combinación que otra app ya esté usando.
+Ambos son globales porque deben funcionar mientras otra aplicación tiene el foco. Los dos se configuran en **Ajustes → Atajos**. Si Windows rechaza una combinación porque otra app ya la ocupa, el ajuste se guarda pero el atajo no se activa.
 
 ## Gesto opcional de clic
 
 | Gesto | Acción |
 |---|---|
-| `Alt` + clic | Buscar la palabra bajo el puntero (por defecto) |
+| `Alt` + clic | Buscar la palabra bajo el puntero (modificador por defecto; activa antes el gesto) |
 | `Ctrl` + clic | Igual, si se elige en Ajustes |
 | `Shift` + clic | Igual, si se elige en Ajustes |
 
-Alt es el valor por defecto porque Ctrl+clic y Shift+clic ya significan algo en navegadores y editores. El gesto es opcional y consume el clic: la aplicación de debajo no lo recibe. Con botón derecho, no se abre el menú contextual de la app de destino. Los clics sin modificador no se tocan nunca y un movimiento de más de unos píxeles se trata como arrastre y se ignora. Consulta [Métodos de captura](Capture-Methods-es).
+El gesto viene desactivado. Al activarlo, Alt es el modificador por defecto porque Ctrl+clic y Shift+clic ya significan algo en navegadores y editores. Consume el clic: la aplicación de debajo no lo recibe. Con botón derecho, no se abre el menú contextual de la app de destino. Los clics sin modificador no se tocan nunca y un movimiento de más de unos píxeles se trata como arrastre y se ignora. Consulta [Métodos de captura](Capture-Methods-es).
 
 ## En el panel
 
@@ -37,4 +37,4 @@ Los botones de la cabecera también responden a un atajo local. Solo funcionan m
 
 ## Atajos en conflicto
 
-Cuando otra aplicación ya tiene registrada una combinación, Ajustes lo indica con **Otra aplicación ya está usando esta combinación** y no la guarda. Usa otra combinación en lugar de forzar el cambio.
+Cuando Windows rechaza una combinación porque otra aplicación ya la ocupa, el ajuste se guarda pero el atajo no se activa. La app no detecta el conflicto por ti, así que elige otra combinación.

@@ -16,7 +16,7 @@ Get `CyberWords_{version}_x64-setup.exe` or the portable ZIP from the [release l
 
 1. Run the downloaded setup.
 2. Start CyberWords from the Start menu. It stays in the system tray and does not open a main window.
-3. Press `Ctrl+Shift+D` over a word to check that capture works.
+3. Press `Alt+Shift+D` over a word to check that capture works.
 4. Open **Settings** to choose your languages and sources.
 
 ## Portable edition

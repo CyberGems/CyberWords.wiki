@@ -37,7 +37,7 @@ The full per-app statement, including every automatic connection and how to disa
 
 1. Download the installer from [Releases](https://github.com/CyberGems/CyberWords/releases). CyberWords is 0.x, so use the release list rather than `releases/latest`.
 2. Run the setup and start CyberWords from the Start menu; it stays in the system tray.
-3. Point at a word in another application and press `Ctrl+Shift+D`.
+3. Point at a word in another application and press `Alt+Shift+D`.
 4. Open **Settings** to choose your interface language, target language, sources and shortcuts.
 
 ---

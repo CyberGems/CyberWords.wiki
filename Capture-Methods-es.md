@@ -29,6 +29,6 @@ El panel se abre igualmente con el campo de búsqueda y una explicación breve, 
 
 ## Buscar al hacer clic
 
-Mantén Ctrl, Alt o Shift y haz clic en una palabra para buscarla. **Alt** es el valor por defecto porque Ctrl+clic y Shift+clic ya significan algo en navegadores y editores. El gesto es opcional: un clic que dispara una búsqueda se consume, así que la aplicación de debajo no lo recibe. Con Ctrl seleccionado, Ctrl+clic ya no abre un enlace en pestaña nueva. Los clics sin modificador no se tocan y un par pulsar-soltar que se movió más de unos píxeles se trata como arrastre y se ignora. El mismo resultado está siempre disponible mediante el atajo global sin interferir.
+Mantén Ctrl, Alt o Shift y haz clic en una palabra para buscarla. El gesto viene desactivado; al activarlo, **Alt** es el modificador por defecto porque Ctrl+clic y Shift+clic ya significan algo en navegadores y editores. Un clic que dispara una búsqueda se consume, así que la aplicación de debajo no lo recibe. Con Ctrl seleccionado, Ctrl+clic ya no abre un enlace en pestaña nueva. Los clics sin modificador no se tocan y un par pulsar-soltar que se movió más de unos píxeles se trata como arrastre y se ignora. El mismo resultado está siempre disponible mediante el atajo global sin interferir.
 
 Configura el modificador y el botón del ratón en **Ajustes → Captura**. Consulta [Atajos de teclado](Keyboard-Shortcuts-es).

@@ -12,7 +12,7 @@ The suite target is English, Spanish, German, French, Italian and Portuguese (Br
 
 1. Open **Settings** in CyberWords.
 2. Select **Interface language** and choose the language you want.
-3. Apply the change. If the app asks for a restart, accept it.
+3. The change applies immediately, including the tray menu. There is no Apply button and no restart.
 
 The chosen language is stored in the app settings and stays active after the app closes.
 
@@ -24,7 +24,7 @@ The chosen language is stored in the app settings and stays active after the app
 - Tray menu entries and installer text when the installer offers a language selector.
 - Shortcut labels and help text that are part of the interface.
 
-User content is not translated. Article titles, notes, file names and clipboard items keep the language they were created in.
+Your own lookups are never translated: a saved word or a history entry keeps the language it was looked up in.
 
 ---
 
@@ -32,7 +32,7 @@ User content is not translated. Article titles, notes, file names and clipboard 
 
 - English is used when a translation is missing.
 - Dates and numbers follow the formatting rules of the selected language where the app supports them.
-- Screenshots in the README and wiki stay in English and Spanish. They are documentation assets, not a claim that the interface only supports two languages.
+- The README and the wiki do not carry screenshots yet. When they do, they will be published in English and Spanish; that is a documentation choice, not a claim that the interface only supports two languages.
 
 ## Help translate
 
