@@ -25,6 +25,7 @@ Here you will find the detailed guides for every part of the app.
 | **Sources** | Google Translate, MyMemory, Free Dictionary API, Wiktionary and Datamuse, each individually switchable |
 | **History and cache** | SQLite database with a 30-day cache, searchable history and saved words |
 | **Languages and themes** | Full interface in six languages (English, Spanish, German, French, Italian and Brazilian Portuguese), with 3 themes (CyberWords, Gray and Light) plus System, which follows Windows |
+| **Accent tints** | Seven tints for CyberWords and Light; Gray stays silver and System follows Windows |
 | **Updates** | Optional automatic check, signed installers and a portable build that updates by hand |
 
 ### Privacy policy
@@ -37,8 +38,9 @@ The full per-app statement, including every automatic connection and how to disa
 
 1. Download the installer from [Releases](https://github.com/CyberGems/CyberWords/releases). CyberWords is 0.x, so use the release list rather than `releases/latest`.
 2. Run the setup and start CyberWords from the Start menu; it stays in the system tray.
-3. Point at a word in another application and press `Alt+Shift+D`.
-4. Open **Settings** to choose your interface language, target language, sources and shortcuts.
+3. Complete the three-step first-run guide, or reopen it later from About.
+4. Point at a word in another application and press `Alt+Shift+D`.
+5. Open **Settings** to choose your interface language, target language, sources and shortcuts.
 
 ---
 

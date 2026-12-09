@@ -7,6 +7,7 @@ Abre **Ajustes** desde el panel o el menú de bandeja. Está organizado en seis 
 ## General
 
 - **Tema:** CyberWords, Gris, Claro o Sistema.
+- **Tinte de acento:** cian, verde azulado, azul, violeta, verde, ámbar o rosa en CyberWords y Claro. Gris sigue plateado.
 - **Idioma de la interfaz:** inglés, español, alemán, francés, italiano o portugués de Brasil. El primer arranque sigue el idioma de Windows.
 - **Traducir a:** idioma de destino de las nuevas búsquedas. Los resultados ya guardados conservan el idioma con el que se buscaron.
 
