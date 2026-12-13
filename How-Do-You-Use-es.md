@@ -37,7 +37,7 @@ Esta es también la vía que conviene usar en terminales, juegos y otros lugares
 
 La ficha agrupa la categoría gramatical, las traducciones candidatas, las traducciones inversas, las definiciones y los ejemplos. Los sinónimos y antónimos aparecen como chips. Haz clic en un término para copiarlo. Si la fuente ofrece una transcripción fonética, aparece junto a la palabra; el botón del altavoz la pronuncia.
 
-Cuando un proveedor no responde, CyberWords muestra igualmente lo que recibió y nombra las fuentes que fallaron. Una palabra sin definiciones puede mostrar solo la traducción; en ese caso la ficha se etiqueta como **solo traducción**.
+Cuando un proveedor no responde, CyberWords muestra igualmente lo que recibió y nombra las fuentes que fallaron, agrupadas en una línea por servicio. Una ficha con definiciones pero sin traducción indica **Sin traducción** y nombra los servicios que sí respondieron.
 
 ## Traducir a otro idioma
 

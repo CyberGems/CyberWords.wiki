@@ -21,7 +21,9 @@ Click any term to copy it. The panel confirms the copy in place.
 
 ## Provider notices
 
-If one service fails or has nothing for a word, the other results are still displayed and a notice names the providers that did not answer. A word with no definitions can still show a translation; in that case the card is labelled **translation only**.
+If one service fails or has nothing for a word, the other results are still displayed and a notice names the providers that did not answer. Problems from the same service are grouped into one line, with the full text on hover.
+
+A word with no definitions can still show a translation. The reverse case also has its own notice: when the translator did not answer but definitions did, the card says **No translation** and points at the services that did reply. A lookup in the same language never asks for a translation, so it never shows that notice.
 
 ## Sources
 

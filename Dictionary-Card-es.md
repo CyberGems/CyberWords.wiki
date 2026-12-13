@@ -21,7 +21,9 @@ Haz clic en cualquier término para copiarlo. El panel confirma la copia en el m
 
 ## Avisos de proveedores
 
-Si un servicio falla o no tiene nada para una palabra, se siguen mostrando los demás resultados y un aviso nombra los proveedores que no respondieron. Una palabra sin definiciones puede mostrar solo la traducción; en ese caso la ficha se etiqueta como **solo traducción**.
+Si un servicio falla o no tiene nada para una palabra, se siguen mostrando los demás resultados y un aviso nombra los proveedores que no respondieron. Los problemas de un mismo servicio se agrupan en una línea, con el texto completo al pasar el ratón.
+
+Una palabra sin definiciones puede mostrar la traducción. El caso inverso también tiene su aviso: cuando el traductor no respondió pero sí las definiciones, la ficha indica **Sin traducción** y señala los servicios que sí contestaron. Una búsqueda al mismo idioma no pide traducción, así que nunca muestra ese aviso.
 
 ## Fuentes
 

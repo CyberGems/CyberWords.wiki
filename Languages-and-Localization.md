@@ -32,6 +32,7 @@ Your own lookups are never translated: a saved word or a history entry keeps the
 
 - English is used when a translation is missing.
 - Dates and numbers follow the formatting rules of the selected language where the app supports them.
+- English and Spanish are maintained by the author. German, French, Italian and Brazilian Portuguese have no native reviewer on record yet, so their wording is unverified until a speaker revises it.
 - The README and the wiki do not carry screenshots yet. When they do, they will be published in English and Spanish; that is a documentation choice, not a claim that the interface only supports two languages.
 
 ## Help translate

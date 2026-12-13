@@ -32,6 +32,7 @@ Tus propias consultas nunca se traducen: una palabra guardada o una entrada del 
 
 - Se usa el inglés cuando falta una traducción.
 - Las fechas y los números siguen las reglas del idioma seleccionado cuando la app lo admite.
+- El inglés y el español los mantiene el autor. El alemán, el francés, el italiano y el portugués de Brasil aún no tienen un revisor nativo registrado, así que su redacción está sin verificar hasta que un hablante la revise.
 - El README y la wiki todavía no incluyen capturas. Cuando las incluyan, se publicarán en inglés y español; es una decisión de documentación, no una afirmación de que la interfaz solo admita dos idiomas.
 
 ## Ayuda a traducir

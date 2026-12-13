@@ -17,12 +17,14 @@ CyberWords keeps a local SQLite database called `cyberwords.db`. It stores your 
 
 Answers are cached for **30 days**. A word you have already looked up is answered instantly from the cache and remains readable when a provider is down. **Settings → Data → Clear lookup cache** removes the cached answers without deleting your history.
 
+A cached answer belongs to the set of sources that produced it. Turning a source off in **Settings → Sources** makes its cached cards unreachable, so the word is asked again without that service. The app also stamps the cache with a schema version: when an update changes what a stored answer means, entries written by the previous version are dropped at startup and never served.
+
 ## History
 
 Every lookup appears in **History**, newest first. You can:
 
 - filter the list or search it by word;
-- delete a single entry;
+- delete a single entry, after a confirmation that names the word;
 - mark an entry as **Saved**, which keeps it even when the history is trimmed or cleared;
 - choose how many entries to keep in **Settings → Data → History entries to keep**;
 - clear everything except saved words with **Clear history**.

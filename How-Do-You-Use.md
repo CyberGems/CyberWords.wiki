@@ -37,7 +37,7 @@ This route is also the one to use in terminals, games and other places where the
 
 The card groups the part of speech, candidate translations, reverse translations, definitions and examples. Synonyms and antonyms appear as chips. Click a term to copy it. If the source provides a phonetic transcription, it appears next to the word; the speaker button reads it aloud.
 
-When a provider does not answer, CyberWords still shows the parts it received and names the sources that failed. A lookup that only produced a translation is labelled as translation only.
+When a provider does not answer, CyberWords still shows the parts it received and names the sources that failed, grouped into one line per service. A card that has definitions but no translation says **No translation** and names the services that did reply.
 
 ## Translate into another language
 
