@@ -7,7 +7,7 @@ Open **Settings** from the panel or the tray menu. It is organised into six sect
 ## General
 
 - **Theme:** CyberWords, Gray, Light or System.
-- **Accent tint:** cyan, teal, blue, violet, green, amber, rose or silver across CyberWords, Gray and Light. Pick silver for pure monochrome Gray.
+- **Accent tint:** cyan, coral, blue, violet, green, amber, rose or silver across CyberWords, Gray and Light. Pick silver for pure monochrome Gray.
 - **Interface language:** English, Spanish, German, French, Italian or Brazilian Portuguese. The first run follows the Windows language.
 - **Translate into:** the target language for new lookups. Already saved results keep the language they were looked up in.
 
