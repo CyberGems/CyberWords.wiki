@@ -25,7 +25,7 @@ Aquí encontrarás las guías detalladas de cada parte de la app.
 | **Fuentes** | Google Translate, MyMemory, Free Dictionary API, Wiktionary y Datamuse, cada una desactivable |
 | **Historial y caché** | Base SQLite con caché de 30 días, historial buscable y palabras guardadas |
 | **Idiomas y temas** | Interfaz completa en seis idiomas (inglés, español, alemán, francés, italiano y portugués de Brasil), con 3 temas (CyberWords, Gris y Claro) más Sistema, que sigue a Windows |
-| **Tintes de acento** | Siete tintes para CyberWords y Claro; Gris sigue plateado y Sistema sigue a Windows |
+| **Tintes de acento** | Ocho tintes (cian, verde azulado, azul, violeta, verde, ámbar, rosa y plata) en todos los temas, incluido Gris; Sistema sigue a Windows |
 | **Actualizaciones** | Comprobación automática opcional, instaladores firmados y versión portable que se actualiza a mano |
 
 ### Política de privacidad

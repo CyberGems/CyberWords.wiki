@@ -25,7 +25,7 @@ Here you will find the detailed guides for every part of the app.
 | **Sources** | Google Translate, MyMemory, Free Dictionary API, Wiktionary and Datamuse, each individually switchable |
 | **History and cache** | SQLite database with a 30-day cache, searchable history and saved words |
 | **Languages and themes** | Full interface in six languages (English, Spanish, German, French, Italian and Brazilian Portuguese), with 3 themes (CyberWords, Gray and Light) plus System, which follows Windows |
-| **Accent tints** | Seven tints for CyberWords and Light; Gray stays silver and System follows Windows |
+| **Accent tints** | Eight tints (cyan, teal, blue, violet, green, amber, rose and silver) across all themes, including Gray; System follows Windows |
 | **Updates** | Optional automatic check, signed installers and a portable build that updates by hand |
 
 ### Privacy policy
