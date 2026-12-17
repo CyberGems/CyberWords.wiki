@@ -19,7 +19,8 @@ Both are global because they must work while another application has focus. Both
 | `Ctrl` + click | Same, if selected in Settings |
 | `Shift` + click | Same, if selected in Settings |
 
-The gesture is off by default. Once you enable it, Alt is the default modifier because Ctrl+Click and Shift+Click already have meanings in browsers and editors. It consumes the click: the application underneath does not receive it. With Right as the mouse button, the target app's context menu does not open. Unmodified clicks are never touched, and a movement beyond a few pixels is treated as a drag and ignored. See [Capture Methods](Capture-Methods).
+The gesture is off by default. Once you enable it, Alt is the default modifier because Ctrl+Click and Shift+Click already have meanings in browsers and editors. It consumes the click: the application underneath does not receive it. With Right as the mouse button, the target app's context menu does not open.
+Unmodified clicks are never touched, and a movement beyond a few pixels is treated as a drag and ignored. See [Capture Methods](Capture-Methods).
 
 ## In the panel
 
@@ -34,6 +35,16 @@ The header buttons also answer to a local shortcut. These work only while the pa
 | `Alt+S` | Open settings |
 | `Alt+B` | Back to the search view |
 | `Alt+W` | Close the panel |
+
+## Settings
+
+| Shortcut | Action |
+|---|---|
+| `Ctrl+F` | Focus and select the settings search field unless a shortcut recorder has focus |
+| `Escape` | Clear a non-empty search query first, or return to the search view when the query is empty |
+| `Enter` / `Space` | Activate the focused button or switch |
+
+While a shortcut recorder field is focused, it captures the next key combination and owns the keyboard, including `Ctrl+F` and `Escape`.
 
 ## Conflicting shortcuts
 

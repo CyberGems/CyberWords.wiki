@@ -4,6 +4,20 @@
 
 Abre **Ajustes** desde el panel o el menú de bandeja. Está organizado en seis secciones: General, Atajos, Captura, Fuentes, Datos y Acerca de.
 
+## Buscar ajustes
+
+En la parte superior de Ajustes, encima de las secciones, hay un campo de búsqueda. Permanece visible mientras se desplaza el contenido y recibe el foco al abrir Ajustes.
+
+Escribe una palabra o parte de una palabra para filtrar las seis secciones en el sitio. La búsqueda no distingue mayúsculas ni acentos, y todas las palabras deben coincidir en el mismo ajuste.
+
+- La búsqueda cubre las etiquetas de las opciones, las pistas, los textos de ayuda, los nombres de las opciones y los títulos de las secciones.
+- Nunca busca valores actuales, rutas de archivo, secretos ni tu historial de búsquedas.
+- Los controles condicionales solo coinciden cuando están disponibles, así que las opciones de captura con clic aparecen cuando **Buscar al hacer clic** está activo y el correo de MyMemory aparece cuando esa fuente está activa.
+- Los resultados conservan el orden original de las secciones, con un contador localizado y un mensaje cuando no hay coincidencias.
+- Los controles que coinciden siguen visibles y editables; al limpiar la búsqueda se restaura la vista completa y su posición de desplazamiento.
+
+Pulsa `Ctrl+F` para enfocar y seleccionar el campo de búsqueda desde cualquier parte de Ajustes. `Escape` limpia primero una consulta no vacía y mantiene Ajustes abierto; un segundo `Escape` vuelve a la vista de búsqueda. Mientras un campo de grabación de atajos tiene el foco, captura la siguiente combinación y el buscador no le quita `Ctrl+F`.
+
 ## General
 
 - **Tema:** CyberWords, Gris, Claro o Sistema.
