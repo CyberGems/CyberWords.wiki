@@ -2,11 +2,17 @@
 
 # Installation & Setup
 
-## Requirements
+## System Requirements
 
-- Windows 10 or Windows 11, 64-bit
-- WebView2 runtime, included in both by default
-- For building from source: Node.js 20 LTS or newer with npm, and Rust 1.80 or newer
+| Requirement | Minimum |
+|---|---|
+| **Operating system** | Windows 10 or Windows 11, 64-bit |
+| **Architecture** | x64 |
+| **Processor** | Dual-core 1 GHz or equivalent |
+| **Memory** | 2 GB |
+| **Disk space** | ~100 MB |
+| **Runtime** | WebView2 Evergreen Runtime (included by default in Windows 10 and 11) |
+| **Privileges** | Standard user |
 
 ## Download
 

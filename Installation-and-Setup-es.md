@@ -2,11 +2,17 @@
 
 # Instalación y configuración
 
-## Requisitos
+## Requisitos del sistema
 
-- Windows 10 u 11 de 64 bits
-- Runtime WebView2, incluido en ambos por defecto
-- Para compilar desde el código: Node.js 20 LTS o superior con npm, y Rust 1.80 o superior
+| Requisito | Mínimo |
+|---|---|
+| **Sistema operativo** | Windows 10 u 11 de 64 bits |
+| **Arquitectura** | x64 |
+| **Procesador** | Doble núcleo a 1 GHz o equivalente |
+| **Memoria** | 2 GB |
+| **Espacio en disco** | ~100 MB |
+| **Entorno de ejecución** | WebView2 Evergreen Runtime (incluido por defecto en Windows 10 y 11) |
+| **Privilegios** | Usuario estándar |
 
 ## Descarga
 
