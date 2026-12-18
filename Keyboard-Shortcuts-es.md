@@ -22,6 +22,12 @@ Ambos son globales porque deben funcionar mientras otra aplicación tiene el foc
 El gesto viene desactivado. Al activarlo, Alt es el modificador por defecto porque Ctrl+clic y Shift+clic ya significan algo en navegadores y editores. Consume el clic: la aplicación de debajo no lo recibe. Con botón derecho, no se abre el menú contextual de la app de destino.
 Los clics sin modificador no se tocan nunca y un movimiento de más de unos píxeles se trata como arrastre y se ignora. Consulta [Métodos de captura](Capture-Methods-es).
 
+## Hoja de atajos de teclado
+
+La hoja de atajos enumera por grupos todos los atajos de CyberWords, incluidos tus atajos globales actuales. Ábrela con `Alt+K`, desde el menú **Ayuda** de la cabecera o desde la fila **Atajos de teclado** del menú de bandeja.
+
+La hoja admite búsqueda, filtra las entradas mientras escribes y limpia la consulta antes de cerrarse con `Escape`. Ciérrala con `Escape`, su botón de cierre o un clic fuera.
+
 ## En el panel
 
 `Escape` cierra el panel salvo que esté fijado. El botón de fijar en la cabecera lo mantiene abierto mientras trabajas. Los términos y sinónimos de un resultado se pueden hacer clic para copiarlos.
@@ -30,6 +36,7 @@ Los botones de la cabecera también responden a un atajo local. Solo funcionan m
 
 | Atajo | Acción |
 |---|---|
+| `Alt+K` | Abrir la hoja de atajos de teclado |
 | `Alt+P` | Fijar o soltar el panel |
 | `Alt+H` | Abrir el historial |
 | `Alt+S` | Abrir los ajustes |

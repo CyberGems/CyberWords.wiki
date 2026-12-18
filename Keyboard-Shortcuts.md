@@ -22,6 +22,12 @@ Both are global because they must work while another application has focus. Both
 The gesture is off by default. Once you enable it, Alt is the default modifier because Ctrl+Click and Shift+Click already have meanings in browsers and editors. It consumes the click: the application underneath does not receive it. With Right as the mouse button, the target app's context menu does not open.
 Unmodified clicks are never touched, and a movement beyond a few pixels is treated as a drag and ignored. See [Capture Methods](Capture-Methods).
 
+## Keyboard shortcuts sheet
+
+The shortcuts sheet lists every CyberWords shortcut by group, including your current global hotkeys. Open it with `Alt+K`, from the header **Help** menu, or from the **Keyboard shortcuts** row in the tray menu.
+
+The sheet supports search, filters entries as you type, and clears the query before closing with `Escape`. Close it with `Escape`, its close button, or a click outside.
+
 ## In the panel
 
 `Escape` dismisses the panel unless it was pinned. The pin button in the header keeps it open while you work. Terms and synonyms in a result can be clicked to copy them.
@@ -30,6 +36,7 @@ The header buttons also answer to a local shortcut. These work only while the pa
 
 | Shortcut | Action |
 |---|---|
+| `Alt+K` | Open the keyboard shortcuts sheet |
 | `Alt+P` | Pin or unpin the panel |
 | `Alt+H` | Open history |
 | `Alt+S` | Open settings |
