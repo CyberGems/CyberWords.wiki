@@ -24,7 +24,7 @@ Unmodified clicks are never touched, and a movement beyond a few pixels is treat
 
 ## Keyboard shortcuts sheet
 
-The shortcuts sheet lists every CyberWords shortcut by group, including your current global hotkeys. Open it with `Alt+K`, from the header **Help** menu, or from the **Keyboard shortcuts** row in the tray menu.
+The shortcuts sheet lists every CyberWords shortcut by group, including your current global hotkeys. Open it with `Alt+K`, from the header **Help** menu, or from **Help > Keyboard shortcuts** in the tray menu.
 
 The sheet supports search, filters entries as you type, and clears the query before closing with `Escape`. Close it with `Escape`, its close button, or a click outside.
 

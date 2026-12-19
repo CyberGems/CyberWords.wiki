@@ -24,7 +24,7 @@ Los clics sin modificador no se tocan nunca y un movimiento de más de unos píx
 
 ## Hoja de atajos de teclado
 
-La hoja de atajos enumera por grupos todos los atajos de CyberWords, incluidos tus atajos globales actuales. Ábrela con `Alt+K`, desde el menú **Ayuda** de la cabecera o desde la fila **Atajos de teclado** del menú de bandeja.
+La hoja de atajos enumera por grupos todos los atajos de CyberWords, incluidos tus atajos globales actuales. Ábrela con `Alt+K`, desde el menú **Ayuda** de la cabecera o desde **Ayuda > Atajos de teclado** en el menú de bandeja.
 
 La hoja admite búsqueda, filtra las entradas mientras escribes y limpia la consulta antes de cerrarse con `Escape`. Ciérrala con `Escape`, su botón de cierre o un clic fuera.
 
