@@ -21,7 +21,7 @@ Press `Ctrl+F` to focus and select the search field from anywhere in Settings. `
 ## General
 
 - **Theme:** CyberWords, Gray, Light or System.
-- **Accent tint:** cyan, coral, blue, violet, green, amber, rose or silver across CyberWords, Gray and Light. Pick silver for pure monochrome Gray.
+- **Accent tint:** cyan, blue, violet, pink, rose, red, coral, amber, green or silver across CyberWords, Gray and Light. Pick silver for pure monochrome Gray.
 - **Interface language:** English, Spanish, German, French, Italian or Brazilian Portuguese. The first run follows the Windows language.
 - **Translate into:** the target language for new lookups. Already saved results keep the language they were looked up in.
 
@@ -43,16 +43,15 @@ A notice in this section explains that selecting the word in the source app need
 
 ## Sources
 
-Four independent switches: **Google Translate (unofficial)**, **MyMemory**, **Datamuse** and **Wiktionary**, plus the optional email field that raises the MyMemory quota from 5,000 to 50,000 characters per day. Turning a source off stops requests to it entirely, pronunciation included.
+Four independent switches: **Google Translate (unofficial)**, **MyMemory**, **Datamuse** and **Wiktionary**, plus the optional email field that raises the MyMemory quota from 5,000 to 50,000 characters per day. Turning a source off stops requests to it entirely, pronunciation included. Free Dictionary API has no switch and stays available for English definitions.
 
 ## Data
 
 - **History entries to keep**
 - **Clear lookup cache**
-- **Clear history**
 - **Profile location**, with a copy button
 
-See [History & Cache](History-and-Cache).
+Clear the lookup history from the History view. See [History & Cache](History-and-Cache).
 
 ## About
 

@@ -27,7 +27,7 @@ Every lookup appears in **History**, newest first. You can:
 - delete a single entry, after a confirmation that names the word;
 - mark an entry as **Saved**, which keeps it even when the history is trimmed or cleared;
 - choose how many entries to keep in **Settings → Data → History entries to keep**;
-- clear everything except saved words with **Clear history**.
+- clear everything except saved words with **Clear history** in the History toolbar.
 
 The confirmation for **Clear history** states that saved words are kept, so it is safe to use while building a personal word list.
 

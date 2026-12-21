@@ -12,7 +12,7 @@ No. There is no backend of its own, no sync and no remote logging. Everything is
 
 ## What leaves my machine?
 
-Only the word or short phrase you look up, and only to the service that answers it: Google Translate, MyMemory, Free Dictionary API, Wiktionary or Datamuse. Each service applies its own privacy policy. You can switch any source off in Settings. See [PRIVACY.md](https://github.com/CyberGems/CyberWords/blob/master/PRIVACY.md).
+Only the word or short phrase you look up, and only to the service that answers it: Google Translate, MyMemory, Free Dictionary API, Wiktionary or Datamuse. Each service applies its own privacy policy. You can switch Google Translate, MyMemory, Datamuse and Wiktionary off in Settings; Free Dictionary API stays on for English definitions. See [PRIVACY.md](https://github.com/CyberGems/CyberWords/blob/master/PRIVACY.md).
 
 ## Why did the panel say there is no word under the cursor?
 
@@ -40,7 +40,7 @@ CyberWords is still 0.x. Pre-releases are published in the [release list](https:
 
 ## How do portable builds update?
 
-They do not update automatically. The update notice links to the release page; download the new ZIP and overwrite your folder while keeping the `data` directory. See [Updates](Updates).
+They do not check for or install updates in the app. Download the new ZIP from [Releases](https://github.com/CyberGems/CyberWords/releases) and overwrite your folder while keeping the `data` directory. See [Updates](Updates).
 
 ## How do I remove my data?
 

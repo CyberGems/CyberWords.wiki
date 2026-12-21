@@ -19,18 +19,18 @@ Here you will find the detailed guides for every part of the app.
 | Feature | Description |
 |---|---|
 | **Capture** | Three routes — UI Automation, classic Win32 edit controls and MSAA — so the word can be read in browsers, Office and older dialogs |
-| **Panel** | Borderless, always on top, placed beside the pointer and flipped at monitor edges; it never steals focus |
+| **Panel** | Borderless, always on top, placed beside the pointer and flipped at monitor edges; it takes keyboard focus when it opens |
 | **Word card** | Part of speech, translations in both directions, definitions, examples, synonyms and antonyms |
 | **Pronunciation** | Google Translate TTS with Windows system voices as an offline fallback |
-| **Sources** | Google Translate, MyMemory, Free Dictionary API, Wiktionary and Datamuse, each individually switchable |
+| **Sources** | Google Translate, MyMemory, Free Dictionary API, Wiktionary and Datamuse; all except Free Dictionary API can be switched off in Settings |
 | **History and cache** | SQLite database with a 30-day cache, searchable history and saved words |
 | **Languages and themes** | Full interface in six languages (English, Spanish, German, French, Italian and Brazilian Portuguese), with 3 themes (CyberWords, Gray and Light) plus System, which follows Windows |
-| **Accent tints** | Eight tints (cyan, coral, blue, violet, green, amber, rose and silver) across all themes, including Gray; System follows Windows |
+| **Accent tints** | Ten tints (cyan, blue, violet, pink, rose, red, coral, amber, green and silver) across all themes, including Gray; System follows Windows |
 | **Updates** | Optional automatic check, signed installers and a portable build that updates by hand |
 
 ### Privacy policy
 
-The full per-app statement, including every automatic connection and how to disable each source, is in [PRIVACY.md](https://github.com/CyberGems/CyberWords/blob/master/PRIVACY.md). The suite-wide statement is at [cybergems.org/privacy](https://cybergems.org/privacy).
+The full per-app statement, including every automatic connection and how to disable the optional sources, is in [PRIVACY.md](https://github.com/CyberGems/CyberWords/blob/master/PRIVACY.md). The suite-wide statement is at [cybergems.org/privacy](https://cybergems.org/privacy).
 
 ---
 

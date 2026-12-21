@@ -19,18 +19,18 @@ Aquí encontrarás las guías detalladas de cada parte de la app.
 | Función | Descripción |
 |---|---|
 | **Captura** | Tres vías — UI Automation, controles Win32 clásicos y MSAA — para leer la palabra en navegadores, Office y diálogos antiguos |
-| **Panel** | Sin bordes, siempre visible, colocado junto al puntero y volteado en los bordes del monitor; nunca roba el foco |
+| **Panel** | Sin bordes, siempre visible, colocado junto al puntero y volteado en los bordes del monitor; toma el foco del teclado al abrirse |
 | **Ficha de palabra** | Categoría gramatical, traducciones en ambos sentidos, definiciones, ejemplos, sinónimos y antónimos |
 | **Pronunciación** | TTS de Google Translate con las voces del sistema de Windows como respaldo sin conexión |
-| **Fuentes** | Google Translate, MyMemory, Free Dictionary API, Wiktionary y Datamuse, cada una desactivable |
+| **Fuentes** | Google Translate, MyMemory, Free Dictionary API, Wiktionary y Datamuse; todas menos Free Dictionary API se pueden desactivar en Ajustes |
 | **Historial y caché** | Base SQLite con caché de 30 días, historial buscable y palabras guardadas |
 | **Idiomas y temas** | Interfaz completa en seis idiomas (inglés, español, alemán, francés, italiano y portugués de Brasil), con 3 temas (CyberWords, Gris y Claro) más Sistema, que sigue a Windows |
-| **Tintes de acento** | Ocho tintes (cian, coral, azul, violeta, verde, ámbar, rosa y plata) en todos los temas, incluido Gris; Sistema sigue a Windows |
+| **Tintes de acento** | Diez tintes (cian, azul, violeta, fucsia, rosa, rojo, coral, ámbar, verde y plata) en todos los temas, incluido Gris; Sistema sigue a Windows |
 | **Actualizaciones** | Comprobación automática opcional, instaladores firmados y versión portable que se actualiza a mano |
 
 ### Política de privacidad
 
-La declaración completa de la app, con todas las conexiones automáticas y cómo desactivar cada fuente, está en [PRIVACY.es.md](https://github.com/CyberGems/CyberWords/blob/master/PRIVACY.es.md). La declaración de la suite está en [cybergems.org/privacy](https://cybergems.org/privacy).
+La declaración completa de la app, con todas las conexiones automáticas y cómo desactivar las fuentes opcionales, está en [PRIVACY.es.md](https://github.com/CyberGems/CyberWords/blob/master/PRIVACY.es.md). La declaración de la suite está en [cybergems.org/privacy](https://cybergems.org/privacy).
 
 ---
 

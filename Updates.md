@@ -28,7 +28,7 @@ Installers are signed with minisign and the public key is compiled into the app.
 
 ## Portable edition
 
-Portable builds do not check automatically. Use **Release page** in the update notice, download the new ZIP and unpack it over your folder. Keep your `data` directory: it holds your settings, history and cache. See [Installation & Setup](Installation-and-Setup).
+Portable builds do not check for or install updates in the app. Download the new ZIP from the [release list](https://github.com/CyberGems/CyberWords/releases) and unpack it over your folder. Keep your `data` directory: it holds your settings, history and cache. See [Installation & Setup](Installation-and-Setup).
 
 ## Before a stable release
 

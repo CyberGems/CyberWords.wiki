@@ -27,7 +27,7 @@ Cada búsqueda aparece en **Historial**, la más reciente primero. Puedes:
 - borrar una entrada concreta, tras una confirmación que nombra la palabra;
 - marcar una entrada como **Guardada**, que se conserva aunque se pode o se borre el historial;
 - elegir cuántas entradas se conservan en **Ajustes → Datos → Entradas del historial**;
-- borrar todo salvo las palabras guardadas con **Borrar historial**.
+- borrar todo salvo las palabras guardadas con **Borrar historial** en la barra de Historial.
 
 La confirmación de **Borrar historial** indica que las palabras guardadas se conservan, así que es seguro usarla mientras construyes tu lista personal.
 

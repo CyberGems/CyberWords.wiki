@@ -21,7 +21,7 @@ Pulsa `Ctrl+F` para enfocar y seleccionar el campo de búsqueda desde cualquier 
 ## General
 
 - **Tema:** CyberWords, Gris, Claro o Sistema.
-- **Tinte de acento:** cian, coral, azul, violeta, verde, ámbar, rosa o plata en CyberWords, Gris y Claro. Elige plata para un tema Gris monocromático puro.
+- **Tinte de acento:** cian, azul, violeta, fucsia, rosa, rojo, coral, ámbar, verde o plata en CyberWords, Gris y Claro. Elige plata para un tema Gris monocromático puro.
 - **Idioma de la interfaz:** inglés, español, alemán, francés, italiano o portugués de Brasil. El primer arranque sigue el idioma de Windows.
 - **Traducir a:** idioma de destino de las nuevas búsquedas. Los resultados ya guardados conservan el idioma con el que se buscaron.
 
@@ -43,16 +43,15 @@ Un aviso en esta sección explica que seleccionar la palabra en la app de origen
 
 ## Fuentes
 
-Cuatro interruptores independientes: **Google Translate (no oficial)**, **MyMemory**, **Datamuse** y **Wiktionary**, más el campo opcional de correo que eleva la cuota de MyMemory de 5.000 a 50.000 caracteres al día. Al desactivar una fuente dejan de enviarse peticiones a ella, pronunciación incluida.
+Cuatro interruptores independientes: **Google Translate (no oficial)**, **MyMemory**, **Datamuse** y **Wiktionary**, más el campo opcional de correo que eleva la cuota de MyMemory de 5.000 a 50.000 caracteres al día. Al desactivar una fuente dejan de enviarse peticiones a ella, pronunciación incluida. Free Dictionary API no tiene interruptor y sigue disponible para definiciones en inglés.
 
 ## Datos
 
 - **Entradas del historial a conservar**
 - **Borrar caché de búsquedas**
-- **Borrar historial**
 - **Ubicación del perfil**, con botón para copiarla
 
-Consulta [Historial y caché](History-and-Cache-es).
+Borra el historial de búsquedas desde la vista Historial. Consulta [Historial y caché](History-and-Cache-es).
 
 ## Acerca de
 

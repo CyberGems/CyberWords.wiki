@@ -28,7 +28,7 @@ Los instaladores se firman con minisign y la clave pública se compila dentro de
 
 ## Edición portable
 
-Las versiones portables no comprueban automáticamente. Usa **Página de la versión** en el aviso, descarga el ZIP nuevo y descomprímelo sobre tu carpeta. Conserva el directorio `data`: contiene tus ajustes, historial y caché. Consulta [Instalación y configuración](Installation-and-Setup-es).
+Las versiones portables no comprueban ni instalan actualizaciones desde la app. Descarga el ZIP nuevo desde la [lista de versiones](https://github.com/CyberGems/CyberWords/releases) y descomprímelo sobre tu carpeta. Conserva el directorio `data`: contiene tus ajustes, historial y caché. Consulta [Instalación y configuración](Installation-and-Setup-es).
 
 ## Antes de una versión estable
 

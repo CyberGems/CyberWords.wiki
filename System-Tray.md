@@ -6,6 +6,8 @@ CyberWords runs as a single-instance tray application. It does not open a main w
 
 ## Tray menu
 
+Left-click the tray icon to open the search panel directly; right-click it to open this in-panel menu.
+
 | Item | Action |
 |---|---|
 | **Search a word…** | Opens the search panel |
@@ -22,7 +24,7 @@ The update entry changes as soon as the state changes, so the menu always shows 
 
 ## Panel behaviour
 
-A lookup opens a borderless panel next to the pointer, on the monitor that has the pointer. It is always on top but does not steal focus: you can keep typing in the application you were reading. The panel flips to the other side when it would overflow the work area.
+A lookup opens a borderless panel next to the pointer, on the monitor that has the pointer. It is always on top and takes keyboard focus when it opens so you can type or use its shortcuts immediately. The panel flips to the other side when it would overflow the work area.
 
 ## Singleton
 

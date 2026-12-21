@@ -17,7 +17,7 @@ Cada búsqueda produce una ficha compacta en el panel. Los campos que aparecen d
 | **Sinónimos y antónimos** | De Datamuse, como chips clicables |
 | **Fuentes** | Nombra los servicios que aportaron la respuesta |
 
-Haz clic en cualquier término para copiarlo. El panel confirma la copia en el mismo sitio.
+Con **Copiar un término al hacer clic** activado (por defecto), un clic en cualquier término lo copia al portapapeles; desactiva ese ajuste para que un clic inicie una búsqueda nueva.
 
 ## Avisos de proveedores
 
@@ -31,11 +31,11 @@ Una palabra sin definiciones puede mostrar la traducción. El caso inverso tambi
 |---|---|---|
 | Traducción y fichas de palabra | Google Translate (`client=gtx`) | No oficial y no documentado. La ficha más completa. Se puede desactivar. |
 | Respaldo de traducción | MyMemory | 5.000 caracteres al día sin correo, 50.000 con él |
-| Definiciones en inglés | Free Dictionary API | `dictionaryapi.dev` |
+| Definiciones en inglés | Free Dictionary API | `dictionaryapi.dev`; siempre activa |
 | Otras definiciones | Wiktionary REST | Contenido CC BY-SA, atribuido en el panel |
 | Sinónimos y antónimos | Datamuse | Inglés |
 
-Cada fuente tiene un interruptor en **Ajustes → Fuentes**. Con una fuente desactivada no se le envía ninguna petición. Solo se envía la palabra buscada, y solo al servicio que responde; consulta [PRIVACY.es.md](https://github.com/CyberGems/CyberWords/blob/master/PRIVACY.es.md).
+Google Translate, MyMemory, Datamuse y Wiktionary tienen interruptor en **Ajustes → Fuentes**; Free Dictionary API sigue activa para definiciones en inglés. Con una fuente desactivada no se le envía ninguna petición. Solo se envía la palabra buscada, y solo al servicio que responde; consulta [PRIVACY.es.md](https://github.com/CyberGems/CyberWords/blob/master/PRIVACY.es.md).
 
 ## Conservar un resultado
 

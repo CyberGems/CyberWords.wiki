@@ -6,6 +6,8 @@ CyberWords funciona como una app de instancia única en la bandeja. No abre una 
 
 ## Menú de bandeja
 
+Haz clic izquierdo en el icono de la bandeja para abrir directamente el panel de búsqueda; haz clic derecho para abrir este menú dentro del panel.
+
 | Opción | Acción |
 |---|---|
 | **Buscar una palabra…** | Abre el panel de búsqueda |
@@ -22,7 +24,7 @@ La entrada de actualizaciones cambia en cuanto cambia el estado, así que el men
 
 ## Comportamiento del panel
 
-Una búsqueda abre un panel sin bordes junto al puntero, en el monitor donde este se encuentra. Está siempre encima pero no roba el foco: puedes seguir escribiendo en la aplicación que estabas leyendo. El panel se voltea al otro lado si se saldría del área de trabajo.
+Una búsqueda abre un panel sin bordes junto al puntero, en el monitor donde este se encuentra. Está siempre encima y toma el foco del teclado al abrirse para que puedas escribir o usar sus atajos de inmediato. El panel se voltea al otro lado si se saldría del área de trabajo.
 
 ## Instancia única
 

@@ -17,7 +17,7 @@ Every lookup produces one compact card in the panel. Which fields appear depends
 | **Synonyms and antonyms** | From Datamuse, shown as clickable chips |
 | **Sources** | Names the services that supplied the answer |
 
-Click any term to copy it. The panel confirms the copy in place.
+With **Copy a term when clicking it** enabled (the default), clicking any term copies it to the clipboard; turn that setting off to make a click start a new lookup.
 
 ## Provider notices
 
@@ -31,11 +31,11 @@ A word with no definitions can still show a translation. The reverse case also h
 |---|---|---|
 | Translation and word cards | Google Translate (`client=gtx`) | Unofficial and undocumented. Richest card. Can be disabled. |
 | Translation fallback | MyMemory | 5,000 characters/day anonymously, 50,000 with an email |
-| English definitions | Free Dictionary API | `dictionaryapi.dev` |
+| English definitions | Free Dictionary API | `dictionaryapi.dev`; always on |
 | Other definitions | Wiktionary REST | Content is CC BY-SA and attributed in the panel |
 | Synonyms and antonyms | Datamuse | English |
 
-Every source has a switch in **Settings → Sources**. Nothing is requested while a source is off. Only the word you looked up is sent, and only to the service that answers it; see [PRIVACY.md](https://github.com/CyberGems/CyberWords/blob/master/PRIVACY.md).
+Google Translate, MyMemory, Datamuse and Wiktionary have switches in **Settings → Sources**; Free Dictionary API stays on for English definitions. Nothing is requested from a disabled source. Only the word you looked up is sent, and only to the service that answers it; see [PRIVACY.md](https://github.com/CyberGems/CyberWords/blob/master/PRIVACY.md).
 
 ## Keeping a result
 
