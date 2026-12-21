@@ -33,6 +33,16 @@ Unpack the ZIP into any folder and run `CyberWords.exe`. The profile lives in a 
 
 The installer is not Authenticode-signed, so Windows may show the blue "Windows protected your PC" dialog on first run. This is expected for an unsigned executable. Click **More info** and then **Run anyway** to continue. You can verify the file first by comparing its SHA-256 with `SHA256SUMS.txt`, scanning it on VirusTotal, or building from source. The source code is public.
 
+## First run
+
+On the first launch, CyberWords opens a three-step welcome guide:
+
+1. **Welcome**: choose the interface language, theme (CyberWords, Gray, Light or System) and accent tint
+2. **Languages & Capture**: choose the source and target translation languages, review the default lookup and quick-search shortcuts, and optionally enable modifier + click lookup
+3. **Ready**: quick tips for looking up the word under the cursor, opening quick search and using the tray icon
+
+Use **Skip** or `Esc` to finish early. Every choice can be changed later in Settings. To reopen the guide, use **Show welcome guide** from the help menu in the main window or from **Settings → About**.
+
 ## Build from source
 
 ```powershell

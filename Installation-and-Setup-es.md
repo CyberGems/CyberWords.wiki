@@ -33,6 +33,16 @@ Descomprime el ZIP en cualquier carpeta y ejecuta `CyberWords.exe`. El perfil vi
 
 El instalador no está firmado con Authenticode, así que Windows puede mostrar el diálogo azul «Windows protegió tu PC» en el primer arranque. Es normal en un ejecutable sin firma. Pulsa **Más información** y después **Ejecutar de todos modos** para continuar. Puedes verificar el archivo antes comparando su SHA-256 con `SHA256SUMS.txt`, analizándolo en VirusTotal o compilándolo tú mismo. El código fuente es público.
 
+## Primer arranque
+
+En el primer inicio, CyberWords abre una guía de bienvenida de tres pasos:
+
+1. **Bienvenida**: elige el idioma de la interfaz, el tema (CyberWords, Gris, Claro o Sistema) y el tinte de acento
+2. **Idiomas y captura**: elige los idiomas de origen y destino de la traducción, revisa los atajos predeterminados de consulta y búsqueda rápida y activa opcionalmente la consulta con modificador + clic
+3. **Listo**: consejos rápidos para consultar la palabra bajo el cursor, abrir la búsqueda rápida y usar el icono de la bandeja
+
+Usa **Omitir** o `Esc` para terminar antes. Todas las opciones se pueden cambiar más adelante en Ajustes. Para volver a abrir la guía, usa **Mostrar guía de bienvenida** desde el menú de ayuda de la ventana principal o desde **Ajustes → Acerca de**.
+
 ## Compilar desde el código
 
 ```powershell
