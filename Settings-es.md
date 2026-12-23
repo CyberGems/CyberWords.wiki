@@ -20,7 +20,7 @@ Pulsa `Ctrl+F` para enfocar y seleccionar el campo de búsqueda desde cualquier 
 
 ## General
 
-- **Tema:** CyberWords, Gris, Claro o Sistema.
+- **Tema:** CyberWords, Gris, Claro o Sistema, mostrados como tarjetas que previsualizan los tokens reales y el tinte activo.
 - **Tinte de acento:** cian, azul, violeta, fucsia, rosa, rojo, coral, ámbar, verde o plata en CyberWords, Gris y Claro. Elige plata para un tema Gris monocromático puro.
 - **Idioma de la interfaz:** inglés, español, alemán, francés, italiano o portugués de Brasil. El primer arranque sigue el idioma de Windows.
 - **Traducir a:** idioma de destino de las nuevas búsquedas. Los resultados ya guardados conservan el idioma con el que se buscaron.

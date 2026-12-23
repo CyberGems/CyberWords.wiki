@@ -26,6 +26,7 @@ Aquí encontrarás las guías detalladas de cada parte de la app.
 | **Historial y caché** | Base SQLite con caché de 30 días, historial buscable y palabras guardadas |
 | **Idiomas y temas** | Interfaz completa en seis idiomas (inglés, español, alemán, francés, italiano y portugués de Brasil), con 3 temas (CyberWords, Gris y Claro) más Sistema, que sigue a Windows |
 | **Tintes de acento** | Diez tintes (cian, azul, violeta, fucsia, rosa, rojo, coral, ámbar, verde y plata) en todos los temas, incluido Gris; Sistema sigue a Windows |
+| **Ajustes y atajos** | La búsqueda de Ajustes filtra las seis secciones en el sitio con `Ctrl+F`; una hoja de atajos buscable se abre con `Alt+K` o desde Ayuda; las tarjetas de tema previsualizan cada aspecto con el tinte activo |
 | **Actualizaciones** | Comprobación automática opcional, instaladores firmados y versión portable que se actualiza a mano |
 
 ### Política de privacidad

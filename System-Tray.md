@@ -13,6 +13,7 @@ Left-click the tray icon to open the search panel directly; right-click it to op
 | **Search a word…** | Opens the search panel |
 | **History…** | Opens the history view |
 | **Settings…** | Opens Settings |
+| **Help** | Submenu with **Keyboard shortcuts**, **Show welcome guide** and **Pin icon to taskbar...** |
 | **Keep panel open** / **Allow closing** | Pins the panel so it survives a click outside, or lets it close on blur again |
 | **Check for updates…** / **Update to vX.Y.Z** | Checks the update channel; becomes the waiting version when a release is available |
 | **Close menu** | Dismisses the menu without changing the panel |
@@ -21,6 +22,8 @@ Left-click the tray icon to open the search panel directly; right-click it to op
 There is no "look up word under cursor" row: the pointer sits on the menu while you click it, so the menu cannot read the word you meant. Use `Alt+Shift+D` over the word, or open **Search** and type it.
 
 The update entry changes as soon as the state changes, so the menu always shows whether something is waiting. See [Updates](Updates).
+
+Hovering the tray icon shows CyberWords and your current lookup shortcut in the tooltip. The pin tip opens in its own passive window beside the tray without taking focus from the active app, so you can read it and dismiss it with its own buttons; reopen it from **Help → Pin icon to taskbar...**.
 
 ## Panel behaviour
 

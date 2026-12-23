@@ -43,6 +43,8 @@ On the first launch, CyberWords opens a three-step welcome guide:
 
 Use **Skip** or `Esc` to finish early. Every choice can be changed later in Settings. To reopen the guide, use **Show welcome guide** from the help menu in the main window or from **Settings → About**.
 
+After the guide finishes, the tray pin tip opens in its own passive window without taking focus from the active app; tick **Don't show again** to skip it on later launches.
+
 ## Build from source
 
 ```powershell

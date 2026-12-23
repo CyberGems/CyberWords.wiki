@@ -26,6 +26,7 @@ Here you will find the detailed guides for every part of the app.
 | **History and cache** | SQLite database with a 30-day cache, searchable history and saved words |
 | **Languages and themes** | Full interface in six languages (English, Spanish, German, French, Italian and Brazilian Portuguese), with 3 themes (CyberWords, Gray and Light) plus System, which follows Windows |
 | **Accent tints** | Ten tints (cyan, blue, violet, pink, rose, red, coral, amber, green and silver) across all themes, including Gray; System follows Windows |
+| **Settings and shortcuts** | Settings search filters all six sections in place with `Ctrl+F`; a searchable shortcuts sheet opens with `Alt+K` or from Help; theme cards preview each face with the active tint |
 | **Updates** | Optional automatic check, signed installers and a portable build that updates by hand |
 
 ### Privacy policy

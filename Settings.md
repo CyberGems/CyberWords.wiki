@@ -20,7 +20,7 @@ Press `Ctrl+F` to focus and select the search field from anywhere in Settings. `
 
 ## General
 
-- **Theme:** CyberWords, Gray, Light or System.
+- **Theme:** CyberWords, Gray, Light or System, shown as cards that preview the real tokens and the active tint.
 - **Accent tint:** cyan, blue, violet, pink, rose, red, coral, amber, green or silver across CyberWords, Gray and Light. Pick silver for pure monochrome Gray.
 - **Interface language:** English, Spanish, German, French, Italian or Brazilian Portuguese. The first run follows the Windows language.
 - **Translate into:** the target language for new lookups. Already saved results keep the language they were looked up in.

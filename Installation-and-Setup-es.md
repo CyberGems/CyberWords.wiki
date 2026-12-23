@@ -43,6 +43,8 @@ En el primer inicio, CyberWords abre una guía de bienvenida de tres pasos:
 
 Usa **Omitir** o `Esc` para terminar antes. Todas las opciones se pueden cambiar más adelante en Ajustes. Para volver a abrir la guía, usa **Mostrar guía de bienvenida** desde el menú de ayuda de la ventana principal o desde **Ajustes → Acerca de**.
 
+Al terminar la guía, el aviso para fijar el icono en la bandeja se abre en su propia ventana pasiva sin quitar el foco a la aplicación activa; marca **No mostrar más** para omitirlo en los siguientes arranques.
+
 ## Compilar desde el código
 
 ```powershell
