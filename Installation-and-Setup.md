@@ -35,15 +35,15 @@ The installer is not Authenticode-signed, so Windows may show the blue "Windows 
 
 ## First run
 
-On the first launch, CyberWords opens a three-step welcome guide:
+On the first launch, CyberWords opens the three-step quick setup:
 
 1. **Welcome**: choose the interface language, theme (CyberWords, Gray, Light or System) and accent tint
 2. **Languages & Capture**: choose the source and target translation languages, review the default lookup and quick-search shortcuts, and optionally enable modifier + click lookup
 3. **Ready**: quick tips for looking up the word under the cursor, opening quick search and using the tray icon
 
-Use **Skip** or `Esc` to finish early. Every choice can be changed later in Settings. To reopen the guide, use **Show welcome guide** from the help menu in the main window or from **Settings → About**.
+Use **Skip** or `Esc` to finish early. Every choice can be changed later in Settings. To reopen it, use **Show quick setup** from the help menu in the main window or from **Settings → About**.
 
-After the guide finishes, the tray pin tip opens in its own passive window without taking focus from the active app; tick **Don't show again** to skip it on later launches.
+After the quick setup finishes, the tray pin tip opens in its own passive window without taking focus from the active app; tick **Don't show again** to skip it on later launches.
 
 ## Build from source
 

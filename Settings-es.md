@@ -58,6 +58,6 @@ Borra el historial de búsquedas desde la vista Historial. Consulta [Historial y
 - **Versión** de la app instalada.
 - **Comprobar actualizaciones automáticamente**: busca una versión nueva unos segundos después del arranque y la muestra en el menú de bandeja; no se descarga nada hasta que lo pidas.
 - **Comprobar actualizaciones**: ejecuta la comprobación al momento.
-- Versión, nombre de la licencia, los controles de actualización y un botón para volver a abrir la guía de bienvenida.
+- Versión, nombre de la licencia, los controles de actualización y un botón para volver a abrir la configuración rápida.
 
 Consulta [Actualizaciones](Updates-es) y [Bandeja del sistema](System-Tray-es).

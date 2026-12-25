@@ -35,15 +35,15 @@ El instalador no está firmado con Authenticode, así que Windows puede mostrar 
 
 ## Primer arranque
 
-En el primer inicio, CyberWords abre una guía de bienvenida de tres pasos:
+En el primer inicio, CyberWords abre la configuración rápida de tres pasos:
 
 1. **Bienvenida**: elige el idioma de la interfaz, el tema (CyberWords, Gris, Claro o Sistema) y el tinte de acento
 2. **Idiomas y captura**: elige los idiomas de origen y destino de la traducción, revisa los atajos predeterminados de consulta y búsqueda rápida y activa opcionalmente la consulta con modificador + clic
 3. **Listo**: consejos rápidos para consultar la palabra bajo el cursor, abrir la búsqueda rápida y usar el icono de la bandeja
 
-Usa **Omitir** o `Esc` para terminar antes. Todas las opciones se pueden cambiar más adelante en Ajustes. Para volver a abrir la guía, usa **Mostrar guía de bienvenida** desde el menú de ayuda de la ventana principal o desde **Ajustes → Acerca de**.
+Usa **Omitir** o `Esc` para terminar antes. Todas las opciones se pueden cambiar más adelante en Ajustes. Para volver a abrirla, usa **Mostrar configuración rápida** desde el menú de ayuda de la ventana principal o desde **Ajustes → Acerca de**.
 
-Al terminar la guía, el aviso para fijar el icono en la bandeja se abre en su propia ventana pasiva sin quitar el foco a la aplicación activa; marca **No mostrar más** para omitirlo en los siguientes arranques.
+Al terminar la configuración rápida, el aviso para fijar el icono en la bandeja se abre en su propia ventana pasiva sin quitar el foco a la aplicación activa; marca **No mostrar más** para omitirlo en los siguientes arranques.
 
 ## Compilar desde el código
 

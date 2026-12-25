@@ -13,7 +13,7 @@ Left-click the tray icon to open the search panel directly; right-click it to op
 | **Search a word…** | Opens the search panel |
 | **History…** | Opens the history view |
 | **Settings…** | Opens Settings |
-| **Help** | Submenu with **Keyboard shortcuts**, **Show welcome guide** and **Pin icon to taskbar...** |
+| **Help** | Submenu with **Keyboard shortcuts**, **Show quick setup** and **Pin icon to taskbar...** |
 | **Keep panel open** / **Allow closing** | Pins the panel so it survives a click outside, or lets it close on blur again |
 | **Check for updates…** / **Update to vX.Y.Z** | Checks the update channel; becomes the waiting version when a release is available |
 | **Close menu** | Dismisses the menu without changing the panel |

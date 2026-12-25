@@ -58,6 +58,6 @@ Clear the lookup history from the History view. See [History & Cache](History-an
 - **Version** of the installed app.
 - **Check for updates automatically**: looks for a new version a few seconds after startup and shows it in the tray menu; nothing is downloaded until you ask.
 - **Check for updates**: runs the check immediately.
-- Version, license name, the update controls and a button to reopen the welcome guide.
+- Version, license name, the update controls and a button to reopen the quick setup.
 
 See [Updates](Updates) and [System Tray](System-Tray).
