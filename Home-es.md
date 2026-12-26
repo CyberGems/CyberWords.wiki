@@ -12,6 +12,10 @@ Aquí encontrarás las guías detalladas de cada parte de la app.
 
 > ¿Es tu primera vez? Empieza por [¿Cómo se usa CyberWords?](How-Do-You-Use-es) para ver ejemplos cotidianos.
 
+![Panel de consulta de CyberWords con la ficha de traducción de serendipia, acepciones, sinónimos y definición](images/main-es.png)
+
+*Ficha de traducción con fonética, acepciones, sinónimos, antónimos y definición de la palabra consultada.*
+
 ---
 
 ## Funciones principales de un vistazo

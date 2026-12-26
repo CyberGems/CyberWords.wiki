@@ -12,6 +12,10 @@ Here you will find the detailed guides for every part of the app.
 
 > New here? Start with [How Do You Use CyberWords?](How-Do-You-Use) for everyday examples.
 
+![CyberWords lookup panel showing the serendipity translation card with senses, synonyms and definition](images/main-en.png)
+
+*Translation card with phonetic, senses, synonyms, antonyms and definition for a looked-up word.*
+
 ---
 
 ## Key Features at a Glance
